@@ -27,6 +27,10 @@ Lately I've also been experimenting with local LLMs and ways to automate more of
 | [FACEIT Widget](https://github.com/evansvl/faceit-widget) | Keeps a Discord profile widget up to date with your FACEIT level, Elo, and latest match. |
 | [Fragment API Python](https://github.com/evansvl/fragment-api-py) | My fork of a Python library for working with Fragment. |
 
+### GitVouch reviews
+
+[![GitVouch developer reviews](https://w.gitvouch.dev/widget/d9ec85fd-b1db-40b5-b12a-45af2f78b698.svg)](https://w.gitvouch.dev/widget/d9ec85fd-b1db-40b5-b12a-45af2f78b698)
+
 ### Get in touch
 
 I'm open to freelance work. If you need a bot, an API integration, or something automated, feel free to message me.
