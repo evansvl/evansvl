@@ -24,8 +24,7 @@ Lately I've also been experimenting with local LLMs and ways to automate more of
 | --- | --- |
 | [Telegram Stars Bot](https://github.com/evansvl/telegram-stars-bot) | A Stars shop with payments, automatic delivery, referrals, and partner bots. Built with Python and aiogram. |
 | [IT Top Diary](https://github.com/evansvl/it-top-diary) | An unofficial mobile app for Top Academy. Timetables, grades, and homework in one place. |
-| [FACEIT Widget](https://github.com/evansvl/faceit-widget) | Keeps a Discord profile widget up to date with your FACEIT level, Elo, and latest match. |
-| [Fragment API Python](https://github.com/evansvl/fragment-api-py) | My fork of a Python library for working with Fragment. |
+
 
 ### Get in touch
 
