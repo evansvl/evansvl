@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="evansvl. Python developer." width="100%">
+  <img src="./assets/profile-banner.png" alt="evansvl. Python, bots & backend." width="100%">
 </p>
+
+<img src="./assets/rei-pixel.png" alt="" width="72" height="246" align="right">
 
 ## Hey, I'm Nikita
 
@@ -18,16 +20,10 @@ I like figuring out how things work, especially when the documentation doesn't t
 
 Lately I've also been experimenting with local LLMs and ways to automate more of my workflow.
 
-### A few things I've built
-
-| Project | About |
-| --- | --- |
-| [Telegram Stars Bot](https://github.com/evansvl/telegram-stars-bot) | A Stars shop with payments, automatic delivery, referrals, and partner bots. Built with Python and aiogram. |
-| [IT Top Diary](https://github.com/evansvl/it-top-diary) | An unofficial mobile app for Top Academy. Timetables, grades, and homework in one place. |
-
-
 ### Get in touch
 
-I'm open to freelance work. If you need a bot, an API integration, or something automated, feel free to message me.
+I'm open to freelance work. If you need a bot, an API integration, or something automated, message me. Every project is priced individually.
 
-[Telegram](https://t.me/hahahahgaha) / [Email](mailto:contact@nnstore.org) / [Portfolio](https://t.me/evansvl_bio) / [Reviews](https://t.me/evansvl_reviews)
+[Telegram](https://t.me/hahahahgaha) · [Email](mailto:evansvl@pm.me) · [Site](https://evansvl.me) · [Reviews](https://t.me/evansvl_reviews)
+
+<sub>Rei Ayanami belongs to khara, Inc. Pixel sprite by <a href="https://www.pixiv.net/artworks/1672208">fujitsuna</a>; banner portrait found on <a href="https://wallhaven.cc/w/gpdm3e">Wallhaven</a>.</sub>
