@@ -24,6 +24,6 @@ Lately I've also been experimenting with local LLMs and ways to automate more of
 
 I'm open to freelance work. If you need a bot, an API integration, or something automated, message me. Every project is priced individually.
 
-[Telegram](https://t.me/hahahahgaha) · [Email](mailto:evansvl@pm.me) · [Site](https://evansvl.me) · [Reviews](https://t.me/evansvl_reviews)
+[Telegram](https://t.me/evansvl) · [Email](mailto:evansvl@pm.me) · [Site](https://evansvl.me) · [Reviews](https://t.me/evansvl_reviews)
 
 <sub>Rei Ayanami belongs to khara, Inc. Pixel sprite by <a href="https://www.pixiv.net/artworks/1672208">fujitsuna</a>; banner portrait found on <a href="https://wallhaven.cc/w/gpdm3e">Wallhaven</a>.</sub>
