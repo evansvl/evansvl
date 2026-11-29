@@ -26,4 +26,6 @@ I'm open to freelance work. If you need a bot, an API integration, or something 
 
 [Telegram](https://t.me/evansvl) · [Email](mailto:evansvl@pm.me) · [Site](https://evansvl.me) · [Reviews](https://t.me/evansvl_reviews)
 
-<sub>Rei Ayanami belongs to khara, Inc. Pixel sprite by <a href="https://www.pixiv.net/artworks/1672208">fujitsuna</a>; banner portrait found on <a href="https://wallhaven.cc/w/gpdm3e">Wallhaven</a>.</sub>
+<p align="right"><img src="./assets/rei-couch.png" alt="" width="420"></p>
+
+<sub>Rei Ayanami belongs to khara, Inc. Pixel sprite by <a href="https://www.pixiv.net/artworks/1672208">fujitsuna</a>; couch Rei by <a href="https://www.pixiv.net/artworks/98926279">monky_sm</a>; banner portrait found on <a href="https://wallhaven.cc/w/gpdm3e">Wallhaven</a>.</sub>
