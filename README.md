@@ -22,10 +22,10 @@ Lately I've also been experimenting with local LLMs and ways to automate more of
 
 ### Get in touch
 
+<img src="./assets/rei-plugsuit.png" alt="" width="33" height="104" align="right">
+
 I'm open to freelance work. If you need a bot, an API integration, or something automated, message me. Every project is priced individually.
 
 [Telegram](https://t.me/evansvl) · [Email](mailto:evansvl@pm.me) · [Site](https://evansvl.me) · [Reviews](https://t.me/evansvl_reviews)
 
-<img src="./assets/rei-desk.gif" alt="" width="300" height="180" align="right">
-
-<sub>Rei Ayanami belongs to khara, Inc. Pixel sprite by <a href="https://www.pixiv.net/artworks/1672208">fujitsuna</a>; classroom animation by <a href="https://www.xiaohongshu.com/explore/67c884b0000000002a0032a4">lei_dada</a>; banner portrait found on <a href="https://wallhaven.cc/w/gpdm3e">Wallhaven</a>.</sub>
+<sub>Rei Ayanami belongs to khara, Inc. Pixel sprite by <a href="https://www.pixiv.net/artworks/1672208">fujitsuna</a>; plugsuit sprite by <a href="https://www.pixiv.net/artworks/18125636">ta2nb</a>; banner portrait found on <a href="https://wallhaven.cc/w/gpdm3e">Wallhaven</a>.</sub>
