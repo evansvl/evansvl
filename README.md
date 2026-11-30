@@ -6,7 +6,7 @@
 
 ## Hey, I'm Nikita
 
-I build Telegram bots, backend services, and tools that save me from doing the same thing twice. Most of my code is Python.
+I build Telegram bots, backend services, and tools that save me from doing the same thing twice. Most of my code is Python. <img src="./assets/mcchicken.png" alt="" width="29" height="16">
 
 I've been taking freelance projects since 2023. I also run my own services, so I spend a fair amount of time with payments, APIs, Docker, and Linux servers.
 
@@ -28,4 +28,4 @@ I'm open to freelance work. If you need a bot, an API integration, or something 
 
 [Telegram](https://t.me/evansvl) · [Email](mailto:evansvl@pm.me) · [Site](https://evansvl.me) · [Reviews](https://t.me/evansvl_reviews)
 
-<sub>Rei Ayanami belongs to khara, Inc. Pixel sprite by <a href="https://www.pixiv.net/artworks/1672208">fujitsuna</a>; plugsuit sprite by <a href="https://www.pixiv.net/artworks/18125636">ta2nb</a>; banner portrait found on <a href="https://wallhaven.cc/w/gpdm3e">Wallhaven</a>.</sub>
+<sub>Rei Ayanami belongs to khara, Inc. Pixel sprite by <a href="https://www.pixiv.net/artworks/1672208">fujitsuna</a>; plugsuit sprite by <a href="https://www.pixiv.net/artworks/18125636">ta2nb</a>; banner portrait found on <a href="https://wallhaven.cc/w/gpdm3e">Wallhaven</a>; McChicken photo by <a href="https://commons.wikimedia.org/wiki/File:McD-McChicken_(transparent).png">Evan-Amos</a> (public domain).</sub>
